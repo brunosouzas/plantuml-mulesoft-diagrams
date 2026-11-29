@@ -36,7 +36,7 @@ GitHub default branch inspected on 2026-10-06: `main`. Release bases are defined
 
 Before planning, reviewing or changing this project, read [the applicable project rules](rules/README.md).
 
-- Board area: `mulesoft` (Azure Boards, project `brunosouzas`).
+- Tracker: Linear brunosouzas, team SW, label `mulesoft`.
 - OpenSpec: no: every change takes the small path.
 - Releases: none. When an article cites a version, Bruno creates an `article-<slug>` tag (not `v*`).
 - The library files under `plantUML/library/brunosouzas/` are `!include` fragments. CI renders every fragment, wrapped in a diagram that includes it (after `GeneralCommon.puml` for the `dist/` ones, which build on it), and every sample; `sample/mulesoft apis local.puml` includes them from a local path and `sample/mulesoft_apis.puml` from the old `brunosouzas/diagrams` URL.
