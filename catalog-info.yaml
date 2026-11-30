@@ -10,7 +10,7 @@ metadata:
     - diagrams
   description: Diagrams and PlantUML library
   annotations:
-    github.com/project-slug: 'brunosouzas/diagrams'
+    github.com/project-slug: 'brunosouzas/plantuml-mulesoft-diagrams'
     backstage.io/techdocs-ref: dir:./techDocs
 spec:
   type: library
