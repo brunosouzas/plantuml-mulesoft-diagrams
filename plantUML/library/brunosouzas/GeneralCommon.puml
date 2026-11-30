@@ -1,4 +1,4 @@
-!global $imgUrl = "https://raw.githubusercontent.com/brunosouzas/diagrams/master/plantUML/library/brunosouzas"
+!global $imgUrl = "https://raw.githubusercontent.com/brunosouzas/plantuml-mulesoft-diagrams/main/plantUML/library/brunosouzas"
 
 ' Colors
 ' ##################################

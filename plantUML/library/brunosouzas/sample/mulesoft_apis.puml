@@ -2,7 +2,7 @@
 
 'allow_mixing
 
-!define pathLibrary https://raw.githubusercontent.com/brunosouzas/diagrams/master/plantUML/library/brunosouzas
+!define pathLibrary https://raw.githubusercontent.com/brunosouzas/plantuml-mulesoft-diagrams/main/plantUML/library/brunosouzas
 !include pathLibrary/GeneralCommon.puml
 !include pathLibrary/dist/mulesoft/Mulesoft.puml
 !include pathLibrary/dist/sap/sap.puml
